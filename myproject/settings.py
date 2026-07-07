@@ -16,7 +16,7 @@ SECRET_KEY = 'django-insecure-)8v!*t3k9#q3l1dg7phvz8%khd7m)kujtlw$hq#-6v!5tc3m@r
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['localhost', '127.0.0.1', '.render.com']
+ALLOWED_HOSTS = ['localhost', '127.0.0.1', 'meal-rater-api.onrender.com', '*']
 
 
 # Application definition
